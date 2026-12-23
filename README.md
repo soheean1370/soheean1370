@@ -1,7 +1,7 @@
 <div align="center">
   <img src="./assets/header.svg" width="100%" alt="Sohee An, AI backend developer"/>
 
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3000&pause=1000&color=E28BA5&center=true&vCenter=true&width=620&height=36&lines=AI+backend+developer;team+lead+of+ZIPSA+%40+PRE-SOMA+2026;OCR%2C+LLM+and+FastAPI+into+services+that+run" alt="typing intro"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3000&pause=1000&color=E28BA5&center=true&vCenter=true&width=620&height=36&lines=AI+backend+developer;OCR%2C+LLM+and+FastAPI+into+services+that+run" alt="typing intro"/>
 
   <p>
     <a href="https://soheean1370.github.io"><img src="https://img.shields.io/badge/Portfolio-F7D6E0?style=flat-square&logo=githubpages&logoColor=7A5C58" alt="Portfolio"/></a>
